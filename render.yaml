@@ -4,4 +4,3 @@ services:
     runtime: static
     buildCommand: ""
     staticPublishPath: .
-    branch: viennagloria/deploy-demo-to-tv
